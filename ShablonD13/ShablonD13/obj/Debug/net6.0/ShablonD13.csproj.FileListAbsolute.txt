@@ -1,0 +1,15 @@
+C:\Users\User\source\repos\ShablonD13\ShablonD13\obj\Debug\net6.0\ShablonD13.csproj.AssemblyReference.cache
+C:\Users\User\source\repos\ShablonD13\ShablonD13\obj\Debug\net6.0\ShablonD13.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\source\repos\ShablonD13\ShablonD13\obj\Debug\net6.0\ShablonD13.AssemblyInfoInputs.cache
+C:\Users\User\source\repos\ShablonD13\ShablonD13\obj\Debug\net6.0\ShablonD13.AssemblyInfo.cs
+C:\Users\User\source\repos\ShablonD13\ShablonD13\obj\Debug\net6.0\ShablonD13.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\ShablonD13\ShablonD13\bin\Debug\net6.0\ShablonD13.exe
+C:\Users\User\source\repos\ShablonD13\ShablonD13\bin\Debug\net6.0\ShablonD13.deps.json
+C:\Users\User\source\repos\ShablonD13\ShablonD13\bin\Debug\net6.0\ShablonD13.runtimeconfig.json
+C:\Users\User\source\repos\ShablonD13\ShablonD13\bin\Debug\net6.0\ShablonD13.dll
+C:\Users\User\source\repos\ShablonD13\ShablonD13\bin\Debug\net6.0\ShablonD13.pdb
+C:\Users\User\source\repos\ShablonD13\ShablonD13\obj\Debug\net6.0\ShablonD13.dll
+C:\Users\User\source\repos\ShablonD13\ShablonD13\obj\Debug\net6.0\refint\ShablonD13.dll
+C:\Users\User\source\repos\ShablonD13\ShablonD13\obj\Debug\net6.0\ShablonD13.pdb
+C:\Users\User\source\repos\ShablonD13\ShablonD13\obj\Debug\net6.0\ShablonD13.genruntimeconfig.cache
+C:\Users\User\source\repos\ShablonD13\ShablonD13\obj\Debug\net6.0\ref\ShablonD13.dll
